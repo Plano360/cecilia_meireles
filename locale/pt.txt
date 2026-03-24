@@ -1,0 +1,340 @@
+#: locale=pt
+
+## Action
+
+### URL
+LinkBehaviour_0CD53F1A_1BC3_5729_419A_5843EA6CB7CC.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CD46F16_1BC3_5739_41A4_802F3A36A938.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_A1A8F36B_B58D_FB48_41C8_DCC964BEA666.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0D1BAE68_1BC3_59E9_4184_1639ADFAAEE5.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CE46E6C_1BC3_59E9_41BA_BD9EF5203D37.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CE5AE6F_1BC3_59E7_4190_13977D14A8C4.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CE0BE73_1BC3_59FF_41B0_FF849567E81A.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CE51E77_1BC3_59E7_41B2_49BC34402C4A.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CE63E7B_1BC3_59EF_41A4_4352063C396A.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CE72E7E_1BC3_59E9_419C_7788834A66A3.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CE15E82_1BC3_5919_41B1_003BCFF88DE5.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CE27E84_1BC3_5919_41A1_205E789A6EE4.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CED3E87_1BC3_5927_4190_0C5AAEBCF845.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CEC9E8A_1BC3_5929_41B2_BE4E53A5A1FC.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CECBE8D_1BC3_592B_41B4_B1297A641D84.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CECDE90_1BC3_5939_41AC_9D1AC8752D55.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CEFBE94_1BC3_5939_41A3_3D5E376DB9EF.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CE8EE98_1BC3_5929_41AD_414A17F34CCA.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CE8FE9B_1BC3_592F_419C_E6D97FC6BA3D.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CE81E9F_1BC3_5927_4190_6D303FCFC900.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CE92EA2_1BC3_5919_41B5_217ACF2609CE.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CEA2EA6_1BC3_5919_41A9_0D5040F41D00.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CF4EEA9_1BC3_596B_419B_6559F4F84B66.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CF5EEB1_1BC3_597B_41AE_23EB6C79406C.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CF7BEB5_1BC3_597B_417A_76A285998722.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CF26EB9_1BC3_596B_41B8_0013255079F7.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CF16EBD_1BC3_596B_41B1_9AFEC8BCF9D1.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CF25EC2_1BC3_5919_4192_4E455DD2A4BB.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CF31EC6_1BC3_5919_419D_9FB3D6AC3C55.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CFFEECA_1BC3_5929_41B4_32F4DC683E2F.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CFD1ECF_1BC3_5927_4191_E072C7384A8F.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CFEEED2_1BC3_5939_41B9_2051D2B61AC4.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CFFAED5_1BC3_593B_41B4_21045CA9C06E.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CF97ED9_1BC3_592B_4195_D80A0508EB40.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CF97EDD_1BC3_592B_41B0_62BFA85DF933.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CFA2EE0_1BC3_5919_41A5_E3A239CC11CF.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CC40EE5_1BC3_591B_41B7_CC35942FCFD1.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CC6BEE9_1BC3_56EB_4191_4EA81BD4E872.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CC15EED_1BC3_56EB_4151_BB23672A1784.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CC05EF0_1BC3_56F9_4199_CCC30AB03422.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CC13EF4_1BC3_56F9_41B8_E7B708B5CDF4.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CC21EF8_1BC3_56E9_4195_808B182741F4.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CCEEEFD_1BC3_56EB_41A5_5810055E22DB.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CC30F00_1BC3_5719_418F_94C21444D060.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CCDCF02_1BC3_571E_41A8_B33742623D02.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CCECF06_1BC3_5719_41A6_4A3C3E69B6B5.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CC8AF0A_1BC3_5729_41A9_2BF695253F3E.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CC99F0D_1BC3_572B_41BA_C8A67418E4AB.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CD58F12_1BC3_5739_41B6_115812D81B94.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CB4FF75_1BC3_57FA_4191_C8CFE76D13CC.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CAF8F6E_1BC3_57E6_4190_7894969EB85B.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CD43F1E_1BC3_5729_41A7_CD1863F6CF50.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CD0BF22_1BC3_5719_41B4_C20554B4296A.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CD0DF25_1BC3_571B_41A7_5E081A23FE3E.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CD1AF29_1BC3_576B_41B4_2DC2CAA047A9.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CD27F2C_1BC3_5769_41A2_FDD58839198E.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CD38F30_1BC3_5779_41BA_ACCF51E11572.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CDC4F33_1BC3_577F_4198_C448852C7113.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CDEBF36_1BC3_5779_41AB_A8BA01011B9F.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CD8AF3A_1BC3_5769_41A3_F9EC42A16374.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CD9AF3E_1BC3_5769_41A4_EF6878E8AB19.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CA43F47_1BC3_5727_418A_82F9346C4E26.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CDB4F4B_1BC3_572F_41B2_288DBB4DF0E1.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CA42F4F_1BC3_5727_41B3_F73009086B0B.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CA51F52_1BC3_5739_4195_71BA21FB2479.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CA1AF55_1BC3_573A_41B1_48860BA49428.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CA7AF59_1BC3_572A_4170_002FACC98B30.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CA07F5D_1BC3_572B_41B5_00F64F3A1B84.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CA21F63_1BC3_571E_41B8_FFF9EE95DD48.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CADEF66_1BC3_57E6_41A6_24568C50493F.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CA88F6A_1BC3_57EE_419F_0E573490AEE5.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_FEFCB400_B19E_845B_41D6_5259033770C0.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CA86F71_1BC3_57FA_417A_7779CB3E550A.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_D67E4A3A_B19A_8CAC_41E5_07777C312973.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CAA0F79_1BC3_57EA_41B9_3157C074F028.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CABDF7C_1BC3_57EA_4191_F951748A3468.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CB5AF80_1BC3_5719_4192_CB77097697CC.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CB74F84_1BC3_5719_4190_3690FB19B2C7.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CB65F87_1BC3_5727_41B7_A7AFA0BEC549.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CBCBF8E_1BC3_5729_419C_6C1F0A2426B4.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CB3AF92_1BC3_5739_41A2_49D0BA18034D.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CBCCF96_1BC3_5739_41A8_ED38C84E1845.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CBF4F99_1BC3_572B_4198_9F8828832C49.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CBE5F9D_1BC3_572B_417F_45B71B5C4C47.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CBF2FA1_1BC3_571B_416C_0C989E8EA498.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CBE0FA4_1BC3_5719_41B5_F214B456FD05.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CB9CFA8_1BC3_5769_4156_921D06E38CC0.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CBABFAB_1BC3_576E_41B8_C664FFE2DC3B.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0CBBAFAF_1BC3_5767_417A_3ECF699F9301.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0C844FB2_1BC3_5779_4193_74842A1FC66F.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0C833FC5_1BC3_571B_4187_F0F55B7693DA.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_0C8F1FCA_1BC3_5729_4185_8C16B1BC1AE5.source = https://api.whatsapp.com/send/?phone=5511997724761&text&type=phone_number&app_absent=0
+LinkBehaviour_D6A82363_B1AB_7CDD_41DD_BE150BD36E1D.source = https://maps.app.goo.gl/UsSwyx1j2MAusZVKA
+LinkBehaviour_E38261D0_B19F_BFFC_41C1_78A3543448CC.source = https://maps.app.goo.gl/UsSwyx1j2MAusZVKA
+LinkBehaviour_E4B16F5E_B1AA_84E4_41E3_F8582E0E8CB9.source = https://www.facebook.com/cmeireles.cmeireles?mibextid=qi2Omg&rdid=gGrTyobynofBxXFa&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F16dF2S5xzx%2F%3Fmibextid%3Dqi2Omg#
+LinkBehaviour_D6B9165C_B197_84E4_41DC_C1D880E40871.source = https://www.facebook.com/cmeireles.cmeireles?mibextid=qi2Omg&rdid=gGrTyobynofBxXFa&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F16dF2S5xzx%2F%3Fmibextid%3Dqi2Omg#
+WebFrame_4AA4226B_5EE9_BBD2_41D7_93443020E72E.url = https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14377.55330038866!2d-73.99492968084243!3d40.75084469078082!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9f775f259%3A0x999668d0d7c3fd7d!2s400+5th+Ave%2C+New+York%2C+NY+10018!5e0!3m2!1ses!2sus!4v1467271743182
+WebFrame_22F9EEFF_0C1A_2293_4165_411D4444EFEA.url = https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14377.55330038866!2d-73.99492968084243!3d40.75084469078082!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9f775f259%3A0x999668d0d7c3fd7d!2s400+5th+Ave%2C+New+York%2C+NY+10018!5e0!3m2!1ses!2sus!4v1467271743182" width="600" height="450" frameborder="0" style="border:0" allowfullscreen>
+LinkBehaviour_FFA3687F_B19E_8CA4_41CF_4C3320C2222B.source = https://www.instagram.com/colegio_ceciliameireles
+LinkBehaviour_D4859132_B196_9CBC_41E2_2B4A9C159942.source = https://www.instagram.com/colegio_ceciliameireles
+
+## Hotspot
+
+### Tooltip
+HotspotPanoramaOverlayArea_F7A4F711_B169_847C_41D2_F07376021C2C.toolTip = Térreo
+
+## Media
+
+### Audio
+audiores_AB9DF8A5_B59C_75FB_41DB_C108ADA88210.mp3Url = media/audio_AC69C083_B5FC_75B8_41C2_F735456A3397_pt.mp3
+
+### Audio Subtitles
+
+### Image
+imlevel_1C04B192_093D_5867_419C_8470E1190B48.url = media/popup_1D61F29B_093C_F865_4189_3CB69A467776_pt_0_0.webp
+imlevel_1C049192_093D_5867_419B_F1DCC9D1FB00.url = media/popup_1D61F29B_093C_F865_4189_3CB69A467776_pt_0_1.webp
+imlevel_1C046192_093D_5867_4105_D56DF03929E0.url = media/popup_1D61F29B_093C_F865_4189_3CB69A467776_pt_0_2.webp
+imlevel_1C047192_093D_5867_4190_4FA7BB5BA8A2.url = media/popup_1D61F29B_093C_F865_4189_3CB69A467776_pt_0_3.webp
+imlevel_1C045192_093D_5867_4185_429513D9CA7F.url = media/popup_1D61F29B_093C_F865_4189_3CB69A467776_pt_0_4.webp
+
+### Popup Image
+
+### Title
+video_5C54F27C_4A0B_C925_41C7_4700B0A8E964.label = AUDIO FINAL
+video_105C3BCE_0905_6FFE_418B_DB7D7C08BF5C.label = AUDIO FINAL
+panorama_426068C4_49F4_3965_41D1_94F9EA4F3098.label = FOTO_0432(1)
+panorama_58250A45_4A74_5967_41C7_8A8098CAAA80.label = FOTO_0497(1)
+panorama_42604EB0_49F4_393D_418A_547F9DA1B49B.label = FOTO_0803
+panorama_42615E76_49F4_7924_41D1_622302A53533.label = Foto_0263.dae_parque
+panorama_4263D4F9_49F4_492F_419B_D80BD5E701FF.label = Foto_0269.dae_Playground
+panorama_42606B76_49F4_5F25_41C2_B1AB14E92786.label = Foto_0417.dae_Maternal II 
+panorama_426381FE_49F4_4B25_41D2_032DD6D50A00.label = Foto_0431.dae_Maternal I
+panorama_42638FA5_49F4_3727_4180_DFED341135FB.label = Foto_0435.dae_Sala Dentista
+panorama_F1CAFB7D_B17B_8CA4_41DB_C49B7B1876FA.label = Foto_0610.dae_Área de lanche_1 
+panorama_8CFAC333_B17B_7CBC_41E4_A16221944F24.label = Foto_0610.dae_Área de lanche_3 
+panorama_8CF9FAF4_B17A_8DA4_41D9_1892199DFA18.label = Foto_0622.dae_Área de lanche_1
+panorama_8CF922B3_B17A_9DBC_41CC_083EFD64B797.label = Foto_0625.dae_cantina_1
+panorama_426180DD_49F4_C967_415E_A2A2E140C143.label = Foto_0763.dae_Hall de entrada para dança_judô6  
+panorama_4261A807_49F4_38E3_4197_0423486C43B9.label = Foto_0780.dae_escada 
+panorama_2A040E28_20BA_3877_4184_F21FBA6938C1.label = Fraudário
+panorama_DA01A5F7_B196_87A4_41C5_D424EDD32BA5.label = IMG_20240718_113011_00_940
+panorama_5809F699_4A0C_49EF_41AB_225EC1D05CDD.label = IMG_20250215_103443_00_177
+panorama_5E2E4B0D_4A34_58E7_41CB_FF39F862B75C.label = IMG_20250215_103938_00_180
+panorama_2A7A3024_20BA_687F_41BC_671071770686.label = IMG_20250215_104806_00_183
+panorama_2A7A1AA0_20BA_5877_41B0_CB3A83A3A10C.label = IMG_20250215_104901_00_184
+panorama_2A7AB52C_20BA_284F_41B5_543FAA46B3F2.label = IMG_20250215_105015_00_186
+panorama_2A7A0FD9_20BA_37C9_4193_44A67FE2EA02.label = IMG_20250215_105106_00_187
+panorama_2A7A6AFB_20B9_D9C9_41A1_B5642B9FB495.label = IMG_20250215_105157_00_188
+panorama_2A79E5FC_20B9_EBCF_41AB_4BC0E160566F.label = IMG_20250215_110533_00_193
+panorama_2A7A20C9_20B9_E9C9_4180_86EB32B91663.label = IMG_20250215_110612_00_194
+panorama_2A7DD711_20BE_2859_41BA_5248D80413FA.label = IMG_20250215_110910_00_196
+panorama_2A7E51CC_20BE_2BCF_41B2_87010B59320B.label = IMG_20250215_110949_00_197
+panorama_2A7E0C79_20BE_58C8_41B2_FF4861FE606C.label = IMG_20250215_111050_00_198
+panorama_2A7E774D_20BE_68C9_4180_6F039063968A.label = IMG_20250215_111130_00_199
+panorama_2A7E7205_20BE_6838_41BC_A9CF530EBE69.label = IMG_20250215_111211_00_200
+panorama_2A7EB2A4_20BE_287F_41BE_F2F27E99408D.label = IMG_20250215_111446_00_204
+panorama_2A7EFD61_20BE_D8F9_41AD_5D389481C913.label = IMG_20250215_111523_00_205
+panorama_2A7E9867_20BE_F8F9_41BC_C616D250AA69.label = IMG_20250215_111632_00_208
+panorama_2A7EB324_20BE_E878_41B0_37956BD11803.label = IMG_20250215_111715_00_209
+panorama_2A7F5DCD_20BE_DBC9_4190_795D1DE58B82.label = IMG_20250215_111819_00_211
+panorama_2A7F989C_20BE_3848_419A_88BBE88A5E49.label = IMG_20250215_111919_00_212
+panorama_2A7FCF66_20BE_58FB_41AA_5DE24BAAB96C.label = IMG_20250215_112308_00_217
+panorama_2A7FFA27_20BE_7879_41B2_6DFAE20E82F8.label = IMG_20250215_112345_00_218
+panorama_2A7FF4F7_20BE_69D9_4171_DA2392BDD8C8.label = IMG_20250215_112445_00_220
+panorama_2A7F5014_20BE_2858_41A0_7B22DDA28520.label = IMG_20250215_112735_00_222
+panorama_2A7FBAC5_20BE_3839_41B2_3E142AE48DAE.label = IMG_20250215_112754_00_223
+panorama_2A7F057F_20BE_28C8_41BE_889E5D42F972.label = IMG_20250215_112943_00_224
+panorama_2A7F40E8_20BF_E9C8_41BB_A9CDBF52598B.label = IMG_20250215_113017_00_225
+panorama_2A7F2654_20BF_E8DF_41C0_5C793C853F95.label = IMG_20250215_113118_00_227
+panorama_2A7921B8_20BE_2848_41AD_D8B2EE078BFD.label = IMG_20250215_113205_00_228
+panorama_2A7EECA4_20BE_3878_41C0_3EFF89E29715.label = IMG_20250215_113234_00_229
+panorama_2A79481A_20BE_5848_41BC_E8762072FC66.label = IMG_20250215_113335_00_230
+panorama_2A7962D7_20BE_69D9_41BC_3BA681E043A2.label = IMG_20250215_113914_00_231
+panorama_2A79ADC8_20BE_7837_419B_277CCEF64DC2.label = IMG_20250215_113938_00_232
+panorama_2A79D4B6_20BE_285B_419F_DC7E36B747E0.label = IMG_20250215_114247_00_235
+panorama_2A79E039_20BE_2849_41C0_3D05A3F18AE8.label = IMG_20250215_114318_00_236
+panorama_2A7CAB91_20BE_D859_41B1_D78A0CD48246.label = IMG_20250215_114526_00_238
+panorama_2A7C8660_20BE_E8F8_4190_3A0E22A3A9D0.label = IMG_20250215_114605_00_239
+panorama_2A7C911F_20BE_E849_41AF_A14077F010D0.label = IMG_20250215_114722_00_240
+panorama_2A7FA74C_20BE_28C8_41A8_FF91274E1065.label = IMG_20250215_115452_00_243
+panorama_2A7FC230_20BE_2857_41BA_FDCC30BF515B.label = IMG_20250215_115512_00_244
+panorama_2B881D0B_20BE_5848_41AC_520A41AB41EF.label = IMG_20250215_115604_00_245
+panorama_2A7CC786_20BE_683B_41AA_64A6F603564A.label = IMG_20250215_115650_00_246
+panorama_2A7C2217_20BE_6859_4183_DB8A0AD84925.label = IMG_20250215_115855_00_247
+panorama_2A7C2CA2_20BE_587B_41A2_EDA7E9AFBEA6.label = IMG_20250215_120134_00_248
+panorama_2A7C07E2_20BE_37FB_41BB_AE6A8C33571E.label = IMG_20250215_120317_00_250
+panorama_2A7C12A0_20BE_2877_41C0_567BE1A8C98E.label = IMG_20250215_120404_00_252
+panorama_2A7F9EDD_20B9_D9C9_4183_3421A2CDC0BC.label = IMG_20250215_120605_00_253
+panorama_2A7C397E_20B9_F8CB_41BB_2C2C3D7CEAFE.label = IMG_20250215_120659_00_254
+panorama_2A7FF44E_20B9_E8CB_41B9_778B34562374.label = IMG_20250215_120741_00_255
+panorama_2A7FFF1D_20B9_D849_419F_2AF112776C64.label = IMG_20250215_120841_00_256
+panorama_2A7C5A7F_20BA_38C9_41B4_26CEA5E32103.label = IMG_20250215_121434_00_257
+panorama_2A7C556B_20BA_28C9_41B9_56602B5C07A8.label = IMG_20250215_121521_00_258
+panorama_CAD40741_DCBB_BC74_41E2_E4702F7A4D2E.label = IMG_20251216_102951_00_002
+panorama_D405156B_DCBB_9C34_41CF_AFBD6F6E91C0.label = IMG_20251216_103112_00_005
+panorama_5B2C8C22_4A3C_D8DD_41B4_E0455CCB312B.label = JUDO
+panorama_2A7C863B_20BA_6849_41BE_8EBEF6844E5A.label = Oficina 1
+panorama_2A7CD10B_20BA_2849_41A4_D49E4E20FB82.label = Oficina 2
+panorama_2A7CABA7_20BA_3878_41B5_D40EAE34795A.label = Oficina 3
+panorama_2A7CF605_20BA_2839_41A0_C2E1395CABC0.label = Oficina 4
+panorama_1F41D0D4_090C_F9E2_4199_965E1C01462E.label = __1
+panorama_C5BC36F0_B179_85BB_41D4_24BC76FA55EC.label = artes 1
+panorama_2A78BB76_20BA_78DB_41AB_B05DD593A2F6.label = corredor secretaria 0
+panorama_2A0436DD_20BA_69C9_41AC_CB8D1AC7ABD7.label = corredor secretaria 1
+panorama_2A05919C_20BA_284F_41B9_49B0572144DF.label = corredor secretaria 2
+panorama_2A040D72_20BA_38DB_4188_542BF49060D0.label = corredor secretaria 3
+panorama_2A04229A_20BA_E84B_41A8_5383A724DCCB.label = corredor secretaria 5
+panorama_2A047D1A_20BA_F84B_41A6_52031D10B1C1.label = corredor secretaria 6
+panorama_2A0427D4_20BA_D7DF_41B9_12619A3131F5.label = corredor secretaria banheiro meninas
+panorama_2A04A2C3_20BA_2839_41BE_340BDF41AD41.label = corredor secretaria banheiro meninos
+panorama_00C51617_10C9_344D_419C_3BD1E094465B.label = dança
+panorama_5887B889_4A0B_D9EF_41D1_90522CDBEF73.label = fOTO_0889
+panorama_14E0A7E4_1BC7_F719_41A8_86163E085059.label = sala idiomas
+panorama_2A7D705C_20BA_E8CF_41BA_F686A1EDA3BA.label = secretaria
+panorama_2A7D6B5D_20BA_F8C9_41AF_D8077FCC7B7D.label = verde
+
+### Video
+videolevel_0468F04E_10DE_CCDC_418A_AFF60D727651.posterURL = media/video_105C3BCE_0905_6FFE_418B_DB7D7C08BF5C_poster_pt.jpg
+videolevel_3957F139_1C47_EB6B_4179_918BE10E86CA.posterURL = media/video_105C3BCE_0905_6FFE_418B_DB7D7C08BF5C_poster_pt.jpg
+videolevel_3957F139_1C47_EB6B_4179_918BE10E86CA.url = media/video_105C3BCE_0905_6FFE_418B_DB7D7C08BF5C_pt.m3u8
+videolevel_0468F04E_10DE_CCDC_418A_AFF60D727651.url = media/video_105C3BCE_0905_6FFE_418B_DB7D7C08BF5C_pt.mp4
+videolevel_9753D0D9_B584_954B_41D2_B390EBADE60F.posterURL = media/video_5C54F27C_4A0B_C925_41C7_4700B0A8E964_poster_pt.jpg
+videolevel_9753D0D9_B584_954B_41D2_B390EBADE60F.url = media/video_5C54F27C_4A0B_C925_41C7_4700B0A8E964_pt.mp4
+
+### Video Subtitles
+
+## Skin
+
+### Button
+Button_0A054365_2D09_CB9F_4145_8C365B373D19_mobile.label = 1º Andar >
+Button_0A054365_2D09_CB9F_4145_8C365B373D19.label = 1º Andar >
+Button_0B73474A_2D18_CB95_41B5_180037BA80BC_mobile.label = 2º Andar >
+Button_0B73474A_2D18_CB95_41B5_180037BA80BC.label = 2º Andar >
+Button_1D2C4FDF_2D7F_BAAB_4198_FBD1E9E469FF_mobile.label = 3º Andar >
+Button_1D2C4FDF_2D7F_BAAB_4198_FBD1E9E469FF.label = 3º Andar >
+Button_0B73474A_2D18_CB95_41B5_180037BA80BC_mobile.pressedLabel = AMENITIES >
+Button_1757CD7D_31FA_0015_4143_A9E37B16A50B.label = BACK
+Button_17EA82B7_3106_0014_41C2_C9B0D9E6F22C_mobile.label = BACK
+Button_15A15DDC_31FA_0014_41A4_CE4305FEC7D1.label = BACK
+Button_2A2DA53B_310E_001C_41C7_8885E712C50B.label = BACK
+Button_1757CD7D_31FA_0015_4143_A9E37B16A50B_mobile.label = BACK
+Button_15A15DDC_31FA_0014_41A4_CE4305FEC7D1_mobile.label = BACK
+Button_175A5214_31FA_0014_4198_930DF49BADD9.label = BACK
+Button_175A5214_31FA_0014_4198_930DF49BADD9_mobile.label = BACK
+Button_2A2DA53B_310E_001C_41C7_8885E712C50B_mobile.label = BACK
+Button_17598215_31FA_0014_41AC_1166AB319171.label = Cantina
+Button_17598215_31FA_0014_41AC_1166AB319171_mobile.label = Cantina
+Button_2A2C553C_310E_0014_41C4_86393D0ADCC7.label = Consultório Dentário
+Button_2A2C553C_310E_0014_41C4_86393D0ADCC7_mobile.label = Consultório Dentário
+Button_15F5A318_3106_001C_41C5_9AA2EF2184CF.label = Escovódromo
+Button_2A2D853B_310E_001C_41C4_1C2E2BAFC35D_mobile.label = Escovódromo
+Button_2A2DE53B_310E_001C_41BB_C7AB6950A4DD.label = Fraldário
+Button_2A2DE53B_310E_001C_41BB_C7AB6950A4DD_mobile.label = Fraldário
+Button_1203FDB8_3106_001C_41B6_C9BE8EDD0DA9.label = Garden
+Button_0B73474A_2D18_CB95_41B5_180037BA80BC.pressedLabel = Inserdt Text
+Button_062AF830_1140_E215_418D_D2FC11B12C47.label = LOREM IPSUM
+Button_4C0CCCF8_5EE8_88BE_41D7_AE304B421CBB.label = LOREM IPSUM
+Button_15A13DDC_31FA_0014_41C5_41AE80876834.label = Laboratório de Ciências
+Button_15A13DDC_31FA_0014_41C5_41AE80876834_mobile.label = Laboratório de Ciências
+Button_13D4FC1E_310A_0017_41BA_DDA6D071C1BA.label = Lorem Ipsum
+Button_1759F215_31FA_0014_41BD_BBFA5FB0D882.pressedLabel = Lorem Ipsum
+Button_15A12DDC_31FA_0014_416B_ED845741AE5F.pressedLabel = Lorem Ipsum
+Button_15A12DDC_31FA_0014_416B_ED845741AE5F_mobile.pressedLabel = Lorem Ipsum
+Button_1759F215_31FA_0014_41BD_BBFA5FB0D882_mobile.pressedLabel = Lorem Ipsum
+Button_17EAE2B7_3106_0014_41C7_DB7FC43AAEE0.pressedLabel = Lorem Ipsum
+Button_17EAE2B7_3106_0014_41C7_DB7FC43AAEE0_mobile.pressedLabel = Lorem Ipsum
+Button_17EAE2B7_3106_0014_41C7_DB7FC43AAEE0_mobile.label = Parque
+Button_17EAE2B7_3106_0014_41C7_DB7FC43AAEE0.label = Parque
+Button_1759F215_31FA_0014_41BD_BBFA5FB0D882_mobile.label = Praça de alimentação
+Button_1759F215_31FA_0014_41BD_BBFA5FB0D882.label = Praça de alimentação
+Button_17EAB2B7_3106_0014_41A7_209417AD3E9A.label = Pátio
+Button_17EAB2B7_3106_0014_41A7_209417AD3E9A_mobile.label = Pátio
+Button_1759A215_31FA_0014_41C7_F6B1044E5BB3_mobile.label = Quadra de esportes
+Button_1759A215_31FA_0014_41C7_F6B1044E5BB3.label = Quadra de esportes
+Button_2A2C253B_310E_001C_41B6_D3A7F4F68C3E.pressedLabel = Reception
+Button_2A2C253B_310E_001C_41B6_D3A7F4F68C3E_mobile.pressedLabel = Reception
+Button_17EAD2B7_3106_0014_41C0_0B5453B4841D.label = Refeitório
+Button_17EAD2B7_3106_0014_41C0_0B5453B4841D_mobile.label = Refeitório
+Button_15EF2665_3106_0035_41AE_9BACA1A48D02.label = Sala de Judô
+Button_15EF2665_3106_0035_41AE_9BACA1A48D02_mobile.label = Sala de Judô
+Button_15A10DDC_31FA_0014_4185_021C898E177D.label = Sala de artes
+Button_2A2C753B_310E_001C_41C4_B649CCC20E3D.label = Sala de inglês / Biblioteca
+Button_2A2C753B_310E_001C_41C4_B649CCC20E3D_mobile.label = Sala de inglês / Biblioteca
+Button_17EB02B7_3106_0014_41AF_05D9AC36B189_mobile.label = Sala de psicomotricidade
+Button_17EB02B7_3106_0014_41AF_05D9AC36B189.label = Sala de psicomotricidade 
+Button_159EDDDC_31FA_0014_419A_61C18E43FE01_mobile.label = Sala de recreação
+Button_159EDDDC_31FA_0014_419A_61C18E43FE01.label = Sala de recreação
+Button_2A2C053B_310E_001C_41A2_583DE489828C.label = Sala de tecnologia / Soul Maker
+Button_2A2C053B_310E_001C_41A2_583DE489828C_mobile.label = Sala de tecnologia / Soul Maker
+Button_15A10DDC_31FA_0014_4185_021C898E177D_mobile.label = Salas de artes
+Button_1757AD7D_31FA_0015_41C7_FB79F56FA149.label = Salas de aula (Fundamental I e II)
+Button_1757AD7D_31FA_0015_41C7_FB79F56FA149_mobile.label = Salas de aula (Fundamental I e II)
+Button_15A12DDC_31FA_0014_416B_ED845741AE5F_mobile.label = Salas de aula (Fundamental I)
+Button_15A12DDC_31FA_0014_416B_ED845741AE5F.label = Salas de aula (Fundamental I)
+Button_2A2C253B_310E_001C_41B6_D3A7F4F68C3E.label = Salas de aula (Infantil)
+Button_2A2C253B_310E_001C_41B6_D3A7F4F68C3E_mobile.label = Salas de aula (Infantil)
+Button_15F5A318_3106_001C_41C5_9AA2EF2184CF_mobile.label = Sala de Dança
+Button_ECA05F0A_B1EE_846C_41E4_30C4E2227468.label = Sala de Dança
+Button_E4F256F0_B199_85BC_41B4_41CBE4C1D4F6_mobile.label = Secretaria
+Button_2A2D853B_310E_001C_41C4_1C2E2BAFC35D.label = Secretaria
+Button_0399826A_2D79_4594_41BA_934A50D0E6B4_mobile.label = Subsolo
+Button_0399826A_2D79_4594_41BA_934A50D0E6B4.label = Subsolo >
+Button_0AEB5577_2D08_CE7B_41B6_192923248F4E.label = Térreo >
+Button_0AEB5577_2D08_CE7B_41B6_192923248F4E_mobile.label = Térreo >
+
+### Image
+Image_0435F73B_2D0F_4BF4_4181_65F86A8DAC19_mobile.url = skin/Image_0435F73B_2D0F_4BF4_4181_65F86A8DAC19_mobile_pt.png
+Image_0435F73B_2D0F_4BF4_4181_65F86A8DAC19.url = skin/Image_0435F73B_2D0F_4BF4_4181_65F86A8DAC19_pt.png
+Image_062A182F_1140_E20B_41B0_9CB8FFD6AA5A.url = skin/Image_062A182F_1140_E20B_41B0_9CB8FFD6AA5A_pt.jpg
+Image_1E18723C_57F1_802D_41C5_8325536874A5.url = skin/Image_1E18723C_57F1_802D_41C5_8325536874A5_pt.jpg
+Image_1E19C23C_57F1_802D_41D1_9DC72DB5C1E1.url = skin/Image_1E19C23C_57F1_802D_41D1_9DC72DB5C1E1_pt.jpg
+Image_4AE43CDD_5EE8_88F7_41B0_426EA5B4F51F.url = skin/Image_4AE43CDD_5EE8_88F7_41B0_426EA5B4F51F_pt.jpg
+Image_4AE4FCDD_5EE8_88F7_41AE_7B34348A877D.url = skin/Image_4AE4FCDD_5EE8_88F7_41AE_7B34348A877D_pt.jpg
+Image_4C0C0CF8_5EE8_88BE_41D1_9925B6B656C3.url = skin/Image_4C0C0CF8_5EE8_88BE_41D1_9925B6B656C3_pt.jpg
+Image_D08A3E8C_B196_846B_41C6_712F2BEA0B9A.url = skin/Image_D08A3E8C_B196_846B_41C6_712F2BEA0B9A_pt.png
+Image_D2529445_B19B_84E4_41BE_85C92686D880.url = skin/Image_D2529445_B19B_84E4_41BE_85C92686D880_pt.png
+Image_D7BFD7D4_B196_83E4_41E1_0E7515AEC4CF.url = skin/Image_D7BFD7D4_B196_83E4_41E1_0E7515AEC4CF_pt.png
+Image_D8CD30B5_B199_7DA4_41DC_6D7F60080BCC.url = skin/Image_D8CD30B5_B199_7DA4_41DC_6D7F60080BCC_pt.png
+
+### Multiline Text
+HTMLText_4AE4BCDD_5EE8_88F7_41A5_FD2F970F1FDC.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:4.310000000000002vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.31vmin;">Mauris aliquet neque quis libero consequat vestibulum. Donec lacinia consequat dolor viverra sagittis. Praesent consequat porttitor risus, eu condimentum nunc. Proin et velit ac sapien luctus efficitur egestas ac augue. Nunc dictum, augue eget eleifend interdum, quam libero imperdiet lectus, vel scelerisque turpis lectus vel ligula. Duis a porta sem. Maecenas sollicitudin nunc id risus fringilla, a pharetra orci iaculis. Aliquam turpis ligula, tincidunt sit amet consequat ac, imperdiet non dolor.</SPAN></SPAN></DIV></div>
+HTMLText_062AD830_1140_E215_41B0_321699661E7F.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:8.059999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:8.06vmin;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.579999999999998vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.58vmin;font-family:'Oswald';"><B><I>LOREM IPSUM</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.579999999999998vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.58vmin;font-family:'Oswald';"><B><I>DOLOR SIT AMET</I></B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:2.08vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.69vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:2.08vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:2.08vmin;font-family:'Oswald';"><B>CONSECTETUR ADIPISCING ELIT. MORBI BIBENDUM PHARETRA LOREM, ACCUMSAN SAN NULLA.</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:0.83vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.69vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.309999999999998vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.31vmin;">Mauris aliquet neque quis libero consequat vestibulum. Donec lacinia consequat dolor viverra sagittis. Praesent consequat porttitor risus, eu condimentum nunc. Proin et velit ac sapien luctus efficitur egestas ac augue. Nunc dictum, augue eget eleifend interdum, quam libero imperdiet lectus, vel scelerisque turpis lectus vel ligula. Duis a porta sem. Maecenas sollicitudin nunc id risus fringilla, a pharetra orci iaculis. Aliquam turpis ligula, tincidunt sit amet consequat ac, imperdiet non dolor.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.31vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.69vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.309999999999998vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.31vmin;">Integer gravida dui quis euismod placerat. Maecenas quis accumsan ipsum. Aliquam gravida velit at dolor mollis, quis luctus mauris vulputate. Proin condimentum id nunc sed sollicitudin.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:2.08vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.69vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:2.08vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:2.08vmin;font-family:'Oswald';"><B><I>DONEC FEUGIAT:</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.309999999999998vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.31vmin;"> • Nisl nec mi sollicitudin facilisis </SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.309999999999998vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.31vmin;"> • Nam sed faucibus est.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.309999999999998vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.31vmin;"> • Ut eget lorem sed leo.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.309999999999998vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.31vmin;"> • Sollicitudin tempor sit amet non urna. </SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.309999999999998vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.31vmin;"> • Aliquam feugiat mauris sit amet.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:2.08vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.69vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:2.08vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:2.08vmin;font-family:'Oswald';"><B><I>LOREM IPSUM:</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:2.499999999999998vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:2.5vmin;font-family:'Oswald';"><B>$150,000</B></SPAN></SPAN></DIV></div>
+HTMLText_4C0C3CF8_5EE8_88BE_41D5_8EEACF3D5601.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:10.42vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:10.42vmin;font-family:'Oswald';"><B><I>LOREM IPSUM</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:10.42vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:10.42vmin;font-family:'Oswald';"><B><I>DOLOR SIT AME</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.829999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:5.83vmin;font-family:'Oswald';"><B>CONSECTETUR ADIPISCING ELIT. MORBI BIBENDUM PHARETRA LOREM, ACCUMSAN SAN NULLA.</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.19vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.69vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:3.189999999999997vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.19vmin;">Mauris aliquet neque quis libero consequat vestibulum. Donec lacinia consequat dolor viverra sagittis. Praesent consequat porttitor risus, eu condimentum nunc. Proin et velit ac sapien luctus efficitur egestas ac augue. Nunc dictum, augue eget eleifend interdum, quam libero imperdiet lectus, vel scelerisque turpis lectus vel ligula. Duis a porta sem. Maecenas sollicitudin nunc id risus fringilla, a pharetra orci iaculis. Aliquam turpis ligula, tincidunt sit amet consequat ac, imperdiet non dolor.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.19vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.69vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:3.189999999999997vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.19vmin;">Integer gravida dui quis euismod placerat. Maecenas quis accumsan ipsum. Aliquam gravida velit at dolor mollis, quis luctus mauris vulputate. Proin condimentum id nunc sed sollicitudin.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.19vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.69vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:5.829999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:5.83vmin;font-family:'Oswald';"><B><I>DONEC FEUGIAT:</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.310000000000002vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.31vmin;"> </SPAN><SPAN STYLE="font-size:3.19vmin;">• Nisl nec mi sollicitudin facilisis </SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.189999999999997vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.19vmin;"> • Nam sed faucibus est.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.189999999999997vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.19vmin;"> • Ut eget lorem sed leo.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.189999999999997vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.19vmin;"> • Sollicitudin tempor sit amet non urna. </SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.189999999999997vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.19vmin;"> • Aliquam feugiat mauris sit amet.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.19vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.69vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:5.829999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:5.83vmin;font-family:'Oswald';"><B><I>LOREM IPSUM:</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.829999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:5.83vmin;font-family:'Oswald';"><B>$150,000</B></SPAN></SPAN></DIV></div>
+HTMLText_1E18123C_57F1_802D_41D2_B0CD0D6533F4.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:8.359999999999989vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:8.36vh;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.7700000000000005vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.77vh;font-family:'Oswald';"><B><I>LOREM IPSUM</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.7700000000000005vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.77vh;font-family:'Oswald';"><B><I>DOLOR SIT AMET</I></B></SPAN></SPAN></DIV></div>
+HTMLText_1E18423C_57F1_802D_41C4_458DB7F892AC.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:2.579999999999997vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:2.58vh;font-family:'Oswald';"><B><I>JOHN DOE</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:2.2699999999999987vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:2.27vh;font-family:'Oswald';"><I>Licensed Real Estate Salesperson</I></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.8vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:0.94vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:2.1099999999999977vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#999999;font-size:2.11vh;font-family:'Oswald';"><I>Tlf.: +11 111 111 111</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:2.1099999999999977vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#999999;font-size:2.11vh;font-family:'Oswald';"><I>jhondoe@realestate.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:2.1099999999999977vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#999999;font-size:2.11vh;font-family:'Oswald';"><I>www.loremipsum.com</I></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:0.94vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:0.94vh;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:0.94vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:0.94vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.249999999999999vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.25vh;">Mauris aliquet neque quis libero consequat vestibulum. Donec lacinia consequat dolor viverra sagittis. Praesent consequat porttitor risus, eu condimentum nunc. Proin et velit ac sapien luctus efficitur egestas ac augue. Nunc dictum, augue eget eleifend interdum, quam libero imperdiet lectus, vel scelerisque turpis lectus vel ligula. Duis a porta sem. Maecenas sollicitudin nunc id risus fringilla, a pharetra orci iaculis. Aliquam turpis ligula, tincidunt sit amet consequat ac, imperdiet non dolor.</SPAN></SPAN></DIV></div>
+HTMLText_4AE4DCDD_5EE8_88F7_41D1_3A00BC21E997.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:10.000000000000004vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:10vmin;font-family:'Oswald';"><B><I>JOHN DOE</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.559999999999997vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:5.56vmin;font-family:'Oswald';"><I>Licensed Real Estate Salesperson</I></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:4.31vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.25vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:4.310000000000002vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#999999;font-size:4.31vmin;font-family:'Oswald';"><I>Tlf.: +11 111 111 111</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.310000000000002vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#999999;font-size:4.31vmin;font-family:'Oswald';"><I>jhondoe@realestate.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.310000000000002vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#999999;font-size:4.31vmin;font-family:'Oswald';"><I>www.loremipsum.com</I></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.25vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.25vmin;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:1.25vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.25vmin;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+HTMLText_29DD1615_3597_79DF_41C4_7593739E5260_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:13px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#cccccc;font-size:13px;font-family:'Malgun Gothic';"><B>Instituto de Ensino </B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:13px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#cccccc;font-size:13px;font-family:'Malgun Gothic';"><B>Cecília Meireles</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:13px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#cccccc;font-size:13px;font-family:'Malgun Gothic';">www.cmeireles.com.br</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:13px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#cccccc;font-size:13px;font-family:'Malgun Gothic';">+55 11 4461-5225</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:13px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+HTMLText_9BA94EF1_B0EA_85BD_41C4_7E1224D6F3D3.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#cccccc;font-size:14px;font-family:'Malgun Gothic';"><B>Instituto de Ensino </B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#cccccc;font-size:14px;font-family:'Malgun Gothic';"><B>Cecília Meireles</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#cccccc;font-size:14px;font-family:'Malgun Gothic';">www.cmeireles.com.br</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#cccccc;font-size:14px;font-family:'Malgun Gothic';">+55 11 4461-5225</SPAN></SPAN></DIV></div>
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Tour Instituto de ensino Cecilia Meireles
